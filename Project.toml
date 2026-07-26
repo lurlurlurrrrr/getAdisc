@@ -1,0 +1,18 @@
+name = "GetAdisc"
+uuid = "4f4f43c8-4c83-4d24-87e4-7c0a7f2dbad1"
+version = "0.1.0"
+
+[deps]
+LurCGT = "4f3ab192-95b7-495a-a0ca-04b4b33dd828"
+SparseArrayKit = "a9a3c162-d163-4c15-8926-b8794fbefed2"
+Telum = "206e1281-4cfe-4f93-80c6-84968ba7c8d5"
+
+[sources]
+LurCGT = {path = "../LurCGT"}
+Telum = {path = "../Telum"}
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]
